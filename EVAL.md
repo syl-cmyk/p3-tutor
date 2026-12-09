@@ -305,6 +305,7 @@ I have one run of each, so I am not sure the length change is real: the baseline
 A diagram of `final`: the main conversation, each skill, each subagent and the guard hook, with arrows for who starts whom and which files each one reads and writes.
 ASCII art in a code block or a Mermaid block are both fine; for example:
 
+```
 teach (skill, main conversation)
   -> lesson-planner (subagent)       reads learner files, searches the web   writes drafts/plan.md
   -> references-finder (subagent)    reads drafts/plan.md, opens each source writes drafts/sources.md
@@ -328,6 +329,7 @@ teach (skill, main conversation)
 /mission (skill)                    asks four questions, writes MISSION.md
 
 guard (PreToolUse hook in tutor/.claude/settings.json): blocks the main conversation from keys/, allows grader and grade-reviewer.
+```
 
 What did you keep from each step, what did you drop, and why?
 Point at the inventory entries in `reviews/components.md` rather than repeating them.
